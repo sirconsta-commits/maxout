@@ -1,0 +1,51 @@
+/** Max Out -ikonisto: oma, yhtenäinen 24px viivaikonisto (1.8px). */
+type P = { size?: number; class?: string; style?: string | Record<string, string | number>; 'stroke-width'?: string | number };
+const S = ({ size = 24, children, ...rest }: P & { children: preact.ComponentChildren }) => (
+  <svg width={size} height={size} viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" {...rest}>{children}</svg>
+);
+
+export const IconToday = (p: P) => <S {...p}><path d="M4 13a8 8 0 1 1 16 0" /><path d="M12 13l4.5-4.5" /><circle cx="12" cy="13" r="1.4" fill="currentColor" /><path d="M4 18h16" /></S>;
+export const IconTrain = (p: P) => <S {...p}><rect x="3" y="4" width="18" height="17" rx="3" /><path d="M3 9h18M8 2v4M16 2v4M7.5 13h3M7.5 17h6" /></S>;
+export const IconLab = (p: P) => <S {...p}><path d="M9 3h6M10 3v6l-5.2 8.6A2.2 2.2 0 0 0 6.7 21h10.6a2.2 2.2 0 0 0 1.9-3.4L14 9V3" /><path d="M7.5 15h9" /></S>;
+export const IconProgress = (p: P) => <S {...p}><path d="M3 20h18" /><path d="M5 16l4.5-5 3.5 3 6-7" /><path d="M15 7h4v4" /></S>;
+export const IconCoach = (p: P) => <S {...p}><circle cx="12" cy="8" r="4" /><path d="M4.5 21a7.5 7.5 0 0 1 15 0" /><path d="M16.5 4.5l2-2" /></S>;
+export const IconPlay = (p: P) => <S {...p}><path d="M7 4.5v15l13-7.5z" fill="currentColor" stroke="none" /></S>;
+export const IconPause = (p: P) => <S {...p}><path d="M8 5v14M16 5v14" stroke-width="3" /></S>;
+export const IconChevron = (p: P) => <S {...p}><path d="M9 5l7 7-7 7" /></S>;
+export const IconBack = (p: P) => <S {...p}><path d="M15 5l-7 7 7 7" /></S>;
+export const IconClose = (p: P) => <S {...p}><path d="M6 6l12 12M18 6L6 18" /></S>;
+export const IconPlus = (p: P) => <S {...p}><path d="M12 5v14M5 12h14" /></S>;
+export const IconCheck = (p: P) => <S {...p}><path d="M5 12.5l4.5 4.5L19 7.5" /></S>;
+export const IconSkip = (p: P) => <S {...p}><path d="M5 5l9 7-9 7z" /><path d="M18 5v14" /></S>;
+export const IconSwap = (p: P) => <S {...p}><path d="M7 4L3 8l4 4" /><path d="M3 8h14" /><path d="M17 20l4-4-4-4" /><path d="M21 16H7" /></S>;
+export const IconTimer = (p: P) => <S {...p}><circle cx="12" cy="13" r="8" /><path d="M12 9v4l2.5 2.5M9.5 2h5" /></S>;
+export const IconSettings = (p: P) => <S {...p}><circle cx="12" cy="12" r="3" /><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z" /></S>;
+export const IconSearch = (p: P) => <S {...p}><circle cx="11" cy="11" r="7" /><path d="M20 20l-3.5-3.5" /></S>;
+export const IconBook = (p: P) => <S {...p}><path d="M4 19.5V5a2 2 0 0 1 2-2h14v15H6a2 2 0 0 0-2 2zm0 0A2 2 0 0 0 6 22h14" /><path d="M9 8h7" /></S>;
+export const IconVideo = (p: P) => <S {...p}><rect x="2.5" y="6" width="13" height="12" rx="2.5" /><path d="M15.5 10.5l6-3.5v10l-6-3.5" /></S>;
+export const IconFlag = (p: P) => <S {...p}><path d="M5 21V4" /><path d="M5 4h11l-2 4 2 4H5" /></S>;
+export const IconBolt = (p: P) => <S {...p}><path d="M13 2L4 14h7l-1 8 9-12h-7z" /></S>;
+export const IconHeart = (p: P) => <S {...p}><path d="M20.8 5.6a5.5 5.5 0 0 0-7.8 0L12 6.7l-1-1.1a5.5 5.5 0 1 0-7.8 7.8L12 22l8.8-8.6a5.5 5.5 0 0 0 0-7.8z" /><path d="M3 12h4l2-3 3 6 2-3h7" /></S>;
+export const IconMoon = (p: P) => <S {...p}><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z" /></S>;
+export const IconSun = (p: P) => <S {...p}><circle cx="12" cy="12" r="4.5" /><path d="M12 1.5v2M12 20.5v2M4.6 4.6l1.4 1.4M18 18l1.4 1.4M1.5 12h2M20.5 12h2M4.6 19.4L6 18M18 6l1.4-1.4" /></S>;
+export const IconEdit = (p: P) => <S {...p}><path d="M12 20h9" /><path d="M16.5 3.5a2.1 2.1 0 1 1 3 3L7 19l-4 1 1-4z" /></S>;
+export const IconTrash = (p: P) => <S {...p}><path d="M3 6h18M8 6V4h8v2M6 6l1 15h10l1-15" /></S>;
+export const IconDownload = (p: P) => <S {...p}><path d="M12 3v12M7 10l5 5 5-5M4 21h16" /></S>;
+export const IconUpload = (p: P) => <S {...p}><path d="M12 21V9M7 14l5-5 5 5M4 3h16" /></S>;
+export const IconInfo = (p: P) => <S {...p}><circle cx="12" cy="12" r="9" /><path d="M12 11v6M12 7.5v.5" /></S>;
+export const IconWarn = (p: P) => <S {...p}><path d="M12 3l10 18H2z" /><path d="M12 10v5M12 18v.5" /></S>;
+export const IconCalendar = (p: P) => <S {...p}><rect x="3" y="5" width="18" height="16" rx="2.5" /><path d="M3 10h18M8 3v4M16 3v4" /></S>;
+export const IconTarget = (p: P) => <S {...p}><circle cx="12" cy="12" r="9" /><circle cx="12" cy="12" r="5" /><circle cx="12" cy="12" r="1.3" fill="currentColor" /></S>;
+export const IconBall = (p: P) => <S {...p}><circle cx="12" cy="12" r="9" /><circle cx="9" cy="9" r=".6" fill="currentColor" /><circle cx="13" cy="8" r=".6" fill="currentColor" /><circle cx="15.5" cy="11" r=".6" fill="currentColor" /><circle cx="10" cy="13" r=".6" fill="currentColor" /><circle cx="13.5" cy="14.5" r=".6" fill="currentColor" /></S>;
+export const IconDumbbell = (p: P) => <S {...p}><path d="M6.5 6.5v11M17.5 6.5v11M3.5 9v6M20.5 9v6M6.5 12h11" /></S>;
+export const IconStep = (p: P) => <S {...p}><path d="M9 6l6 6-6 6" /></S>;
+export const IconStepBack = (p: P) => <S {...p}><path d="M15 6l-6 6 6 6" /></S>;
+export const IconLine = (p: P) => <S {...p}><path d="M4 20L20 4" /><circle cx="4" cy="20" r="1.6" fill="currentColor" /><circle cx="20" cy="4" r="1.6" fill="currentColor" /></S>;
+export const IconCompare = (p: P) => <S {...p}><rect x="3" y="4" width="8" height="16" rx="2" /><rect x="13" y="4" width="8" height="16" rx="2" /></S>;
+export const IconCamera = (p: P) => <S {...p}><path d="M3 8a2 2 0 0 1 2-2h2.5L9 4h6l1.5 2H19a2 2 0 0 1 2 2v10a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /><circle cx="12" cy="13" r="4" /></S>;
+export const IconLink = (p: P) => <S {...p}><path d="M10 14a4 4 0 0 0 5.7 0l3-3a4 4 0 0 0-5.7-5.7l-1 1" /><path d="M14 10a4 4 0 0 0-5.7 0l-3 3a4 4 0 0 0 5.7 5.7l1-1" /></S>;
+export const IconUndo = (p: P) => <S {...p}><path d="M9 14L4 9l5-5" /><path d="M4 9h10.5a5.5 5.5 0 0 1 0 11H11" /></S>;
+export const IconRefresh = (p: P) => <S {...p}><path d="M21 12a9 9 0 0 1-15.5 6.2L3 16" /><path d="M3 12A9 9 0 0 1 18.5 5.8L21 8" /><path d="M21 3v5h-5M3 21v-5h5" /></S>;
+export const IconStop = (p: P) => <S {...p}><rect x="6" y="6" width="12" height="12" rx="2" fill="currentColor" stroke="none" /></S>;
+export const IconSpark = (p: P) => <S {...p}><path d="M12 2l2.2 6.6L21 11l-6.8 2.4L12 20l-2.2-6.6L3 11l6.8-2.4z" /></S>;
+export const IconRuler = (p: P) => <S {...p}><path d="M3 17L17 3l4 4L7 21z" /><path d="M7 13l2 2M10 10l2 2M13 7l2 2" /></S>;
