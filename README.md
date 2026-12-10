@@ -2,6 +2,8 @@
 
 > **Maximize your potential.**
 
+**Sovellus:** https://sirconsta-commits.github.io/maxout/ – avaa puhelimen Chromessa ja valitse ⋮ → *Asenna sovellus*.
+
 Max Out on suomenkielinen, offline-tilassa toimiva verkkosovellus (PWA) golfin kokonaisvaltaiseen harjoitteluun: svingi (Hogan-polku), draiveri ja mailanpään nopeus, fysiikka, lähipeli, puttaus, pelaaminen, palautuminen sekä omien svingihypoteesien testaus (Swing Lab).
 
 - **Ei tiliä, palvelinta, mainoksia eikä seurantaa.** Kaikki data on vain laitteella (IndexedDB).
@@ -92,9 +94,8 @@ Käännös on täysin staattinen: `dist/` sisältää kaiken, eikä sovellus tar
 
 Mikä tahansa staattinen HTTPS-palvelin kelpaa. Esimerkkejä (kaikissa on maksuton taso; tarkista ehdot itse):
 
-**GitHub Pages**
-1. Luo repositorio ja vie `dist/`-kansion sisältö esim. `gh-pages`-haaraan.
-2. *Settings → Pages → Branch: gh-pages / root*.
+**GitHub Pages (käytössä)**
+- Työnkulku `.github/workflows/pages.yml` ajaa testit, kääntää ja julkaisee automaattisesti jokaisesta `main`-haaran päivityksestä. Jos testit epäonnistuvat, julkaisua ei tehdä.
 
 **Cloudflare Pages / Netlify**
 - Raahaa `dist/`-kansio palvelun hallintapaneelin "Deploy"-kohtaan, tai yhdistä repositorio: build-komento `npm run build`, julkaisukansio `dist`.
